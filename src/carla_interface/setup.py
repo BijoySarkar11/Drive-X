@@ -19,7 +19,7 @@ setup(
     maintainer="Bijoy",
     maintainer_email="bijoy@example.com",
     description="CARLA 0.9.16 simulator bridge, ego/sensor spawner, TF2 broadcaster, and vehicle control interface.",
-    license="MIT",
+    license="Apache-2.0",
     tests_require=["pytest"],
     entry_points={
         "console_scripts": [

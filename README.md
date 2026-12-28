@@ -10,7 +10,7 @@
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![YOLO11n](https://img.shields.io/badge/Detection-YOLO11n-00B8D9?style=flat-square)](https://docs.ultralytics.com/)
 [![Tests](https://img.shields.io/badge/Unit_Tests-57_passing-2EA043?style=flat-square)](#unit-tests)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](#license)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue?style=flat-square)](LICENSE)
 
 [Overview](#overview) · [Architecture](#system-architecture) · [Features](#key-features) · [Packages](#packages) · [Evaluation](#evaluation-scenarios) · [Installation](#installation--build) · [Quick Start](#quick-start)
 
@@ -319,4 +319,4 @@ python3 -m pytest src/*/test/ -v
 
 ## License
 
-Released under the **MIT License**.
+Released under the [Apache License 2.0](LICENSE).

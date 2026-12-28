@@ -19,7 +19,7 @@ setup(
     maintainer="Bijoy",
     maintainer_email="bijoy@example.com",
     description="OpenCV lane boundary, lane center, lateral offset, and curvature estimation.",
-    license="MIT",
+    license="Apache-2.0",
     tests_require=["pytest"],
     entry_points={
         "console_scripts": [

@@ -19,7 +19,7 @@ setup(
     maintainer="Bijoy",
     maintainer_email="bijoy@example.com",
     description="Camera, depth, and LiDAR fusion for 3D obstacle pose, distance, and relative velocity.",
-    license="MIT",
+    license="Apache-2.0",
     tests_require=["pytest"],
     entry_points={
         "console_scripts": [

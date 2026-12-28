@@ -19,7 +19,7 @@ setup(
     maintainer="Bijoy",
     maintainer_email="bijoy@example.com",
     description="Ego vehicle pose, orientation, and velocity estimation from GNSS, IMU, and odometry.",
-    license="MIT",
+    license="Apache-2.0",
     tests_require=["pytest"],
     entry_points={
         "console_scripts": [

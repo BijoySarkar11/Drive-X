@@ -5,7 +5,7 @@
   <version>0.1.0</version>
   <description>YOLO11n camera object detection and traffic-light state classification.</description>
   <maintainer email="bijoy@example.com">Bijoy</maintainer>
-  <license>MIT</license>
+  <license>Apache-2.0</license>
 
   <exec_depend>rclpy</exec_depend>
   <exec_depend>std_msgs</exec_depend>

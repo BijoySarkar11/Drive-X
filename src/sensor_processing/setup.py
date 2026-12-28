@@ -19,7 +19,7 @@ setup(
     maintainer="Bijoy",
     maintainer_email="bijoy@example.com",
     description="LiDAR preprocessing, ground removal, Euclidean clustering, and 3D obstacle extraction.",
-    license="MIT",
+    license="Apache-2.0",
     tests_require=["pytest"],
     entry_points={
         "console_scripts": [
