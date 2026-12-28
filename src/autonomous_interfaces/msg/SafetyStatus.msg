@@ -1,0 +1,6 @@
+std_msgs/Header header
+bool emergency_brake_active
+float32 min_ttc_s
+float32 min_obstacle_distance_m
+float32 collision_risk
+string trigger_reason

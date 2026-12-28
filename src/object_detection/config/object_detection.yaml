@@ -1,0 +1,6 @@
+object_detector_node:
+  ros__parameters:
+    model_path: "models/yolo11n.pt"
+    confidence_threshold: 0.35
+    imgsz: 640
+    publish_debug_image: true

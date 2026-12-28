@@ -1,0 +1,10 @@
+uint32 id
+string class_name
+float32 confidence
+geometry_msgs/Pose pose
+geometry_msgs/Vector3 size
+geometry_msgs/Vector3 velocity
+float32 distance
+float32 heading
+builtin_interfaces/Time last_seen
+bool is_stationary

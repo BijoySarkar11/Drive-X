@@ -1,0 +1,6 @@
+lidar_processor_node:
+  ros__parameters:
+    lidar_height_m: 2.1
+    ground_dist_thresh: 0.20
+    cluster_eps: 0.80
+    cluster_min_points: 8

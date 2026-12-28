@@ -1,0 +1,61 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Enabled: true
+      Name: Grid
+      Reference Frame: odom
+      Plane Cell Count: 80
+    - Class: rviz_default_plugins/TF
+      Enabled: true
+      Name: TF
+      Show Arrows: true
+      Show Axes: true
+      Show Names: false
+    - Class: rviz_default_plugins/Path
+      Enabled: true
+      Name: Planned Trajectory
+      Topic:
+        Value: /planning/trajectory_viz
+      Color: 0; 255; 100
+      Line Width: 0.35
+      Line Style: Billboards
+    - Class: rviz_default_plugins/PointCloud2
+      Enabled: true
+      Name: LiDAR
+      Topic:
+        Value: /lidar/points
+      Size (Pixels): 2
+      Style: Points
+      Color Transformer: AxisColor
+      Axis: Z
+    - Class: rviz_default_plugins/Image
+      Enabled: true
+      Name: RGB Camera
+      Topic:
+        Value: /camera/rgb/image
+    - Class: rviz_default_plugins/Odometry
+      Enabled: true
+      Name: Ego Odometry
+      Topic:
+        Value: /vehicle/odometry
+      Keep: 40
+  Global Options:
+    Background Color: 40; 40; 40
+    Fixed Frame: odom
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/SetGoal
+      Topic:
+        Value: /goal_pose
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 45.0
+      Target Frame: base_link

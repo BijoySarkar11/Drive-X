@@ -1,0 +1,52 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Enabled: true
+      Name: Grid
+      Reference Frame: base_link
+      Plane Cell Count: 40
+    - Class: rviz_default_plugins/TF
+      Enabled: true
+      Name: TF
+      Show Arrows: true
+      Show Axes: true
+      Show Names: true
+    - Class: rviz_default_plugins/PointCloud2
+      Enabled: true
+      Name: LiDAR
+      Topic:
+        Value: /lidar/points
+      Size (Pixels): 2
+      Style: Points
+      Color Transformer: AxisColor
+      Axis: Z
+    - Class: rviz_default_plugins/Image
+      Enabled: true
+      Name: RGB Camera
+      Topic:
+        Value: /camera/rgb/image
+    - Class: rviz_default_plugins/Image
+      Enabled: true
+      Name: Depth Camera
+      Topic:
+        Value: /camera/depth/image
+    - Class: rviz_default_plugins/Odometry
+      Enabled: true
+      Name: Ego Odometry
+      Topic:
+        Value: /vehicle/odometry
+      Keep: 50
+  Global Options:
+    Background Color: 40; 40; 40
+    Fixed Frame: base_link
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 35.0
+      Target Frame: base_link

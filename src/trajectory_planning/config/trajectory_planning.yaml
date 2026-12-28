@@ -1,0 +1,12 @@
+waypoint_planner_node:
+  ros__parameters:
+    host: "localhost"
+    port: 2000
+    publish_rate_hz: 10.0
+    horizon_m: 75.0
+    waypoint_spacing_m: 1.5
+    cruise_speed_mps: 7.5
+    max_lat_accel_mps2: 1.55
+    max_accel_mps2: 2.0
+    max_decel_mps2: 3.6
+    curvature_window_pts: 2

@@ -1,0 +1,4 @@
+lane_detector_node:
+  ros__parameters:
+    publish_debug_image: true
+    lane_width_m: 3.5

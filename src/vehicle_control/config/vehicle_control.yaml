@@ -1,0 +1,21 @@
+vehicle_control_node:
+  ros__parameters:
+    control_rate_hz: 20.0
+    trajectory_timeout_s: 0.75
+    speed_preview_distance_m: 1.5
+    output_topic: "/vehicle/control"
+    wheelbase_m: 2.875
+    max_steer_angle_rad: 1.22173
+    max_steer_rate_rad_s: 2.4
+    base_lookahead_m: 3.5
+    lookahead_gain_s: 0.35
+    min_lookahead_m: 3.0
+    max_lookahead_m: 12.0
+    pid:
+      kp: 1.4
+      ki: 0.15
+      kd: 0.05
+      integral_limit: 4.0
+      max_accel_mps2: 2.5
+      max_decel_mps2: 5.5
+      stop_hold_decel_mps2: 4.5

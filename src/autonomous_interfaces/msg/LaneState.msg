@@ -1,0 +1,12 @@
+std_msgs/Header header
+bool detected
+bool left_detected
+bool right_detected
+float32[] left_coeffs
+float32[] right_coeffs
+float32[] center_coeffs
+float32 lateral_offset_m
+float32 heading_error_rad
+float32 curvature
+float32 lane_width_m
+float32 confidence

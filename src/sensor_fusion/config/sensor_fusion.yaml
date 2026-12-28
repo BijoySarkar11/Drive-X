@@ -1,0 +1,7 @@
+sensor_fusion_node:
+  ros__parameters:
+    cam_x: 1.6
+    cam_y: 0.0
+    cam_z: 1.45
+    cam_pitch_deg: -5.0
+    lidar_match_radius_m: 2.8

@@ -1,0 +1,94 @@
+carla_bridge_node:
+  ros__parameters:
+    host: "localhost"
+    port: 2000
+    timeout_s: 15.0
+    town: "Town05_Opt"
+    fixed_delta_seconds: 0.05
+    vehicle_blueprint: "vehicle.tesla.model3"
+    role_name: "ego_vehicle"
+    spawn_point_index: 0
+    max_steer_angle_rad: 1.22173  # ~70 deg nominal front steer for Tesla Model 3
+    follow_spectator: true
+    control_topic: "/vehicle/control"
+    publish_eval_ground_truth: true
+
+    # Sensor poses in CARLA base_link frame (meters, degrees: x forward, y right, z up)
+    rgb_camera:
+      width: 640
+      height: 480
+      fov_deg: 90.0
+      x: 1.6
+      y: 0.0
+      z: 1.45
+      pitch_deg: -5.0
+
+    depth_camera:
+      width: 640
+      height: 480
+      fov_deg: 90.0
+      x: 1.6
+      y: 0.0
+      z: 1.45
+      pitch_deg: -5.0
+
+    lidar:
+      channels: 64
+      points_per_second: 320000
+      rotation_frequency: 20.0
+      range_m: 80.0
+      upper_fov_deg: 10.0
+      lower_fov_deg: -32.0
+      x: 0.0
+      y: 0.0
+      z: 2.1
+
+    rear_camera:
+      width: 480
+      height: 360
+      fov_deg: 105.0
+      x: -2.1
+      y: 0.0
+      z: 1.45
+      pitch_deg: -5.0
+      yaw_deg: 180.0
+
+    rear_radar:
+      x: -2.2
+      y: 0.0
+      z: 0.75
+      yaw_deg: 180.0
+      horizontal_fov_deg: 110.0
+      vertical_fov_deg: 25.0
+      range_m: 35.0
+      points_per_second: 4000
+
+    left_radar:
+      x: 0.0
+      y: -0.95
+      z: 0.75
+      yaw_deg: -90.0
+      horizontal_fov_deg: 110.0
+      vertical_fov_deg: 25.0
+      range_m: 25.0
+      points_per_second: 3500
+
+    right_radar:
+      x: 0.0
+      y: 0.95
+      z: 0.75
+      yaw_deg: 90.0
+      horizontal_fov_deg: 110.0
+      vertical_fov_deg: 25.0
+      range_m: 25.0
+      points_per_second: 3500
+
+    gnss:
+      x: 0.0
+      y: 0.0
+      z: 2.0
+
+    imu:
+      x: 0.0
+      y: 0.0
+      z: 1.0

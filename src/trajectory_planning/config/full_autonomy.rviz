@@ -1,0 +1,148 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Enabled: true
+      Name: Grid
+      Reference Frame: odom
+      Plane Cell Count: 100
+      Cell Size: 2.0
+      Color: 70; 74; 84
+    - Class: rviz_default_plugins/TF
+      Enabled: false
+      Name: TF
+      Show Arrows: false
+      Show Axes: false
+      Show Names: false
+    - Class: rviz_default_plugins/Path
+      Enabled: true
+      Name: Planned Trajectory
+      Topic:
+        Value: /planning/trajectory_viz
+      Color: 0; 235; 150
+      Line Width: 0.45
+      Line Style: Billboards
+    - Class: rviz_default_plugins/MarkerArray
+      Enabled: true
+      Name: Ego & 3D Perception
+      Topic:
+        Value: /perception/objects_viz
+    - Class: rviz_default_plugins/PointCloud2
+      Alpha: 0.35
+      Color: 80; 130; 175
+      Color Transformer: FlatColor
+      Enabled: true
+      Name: Raw LiDAR
+      Size (Pixels): 1
+      Style: Flat Squares
+      Topic:
+        Value: /lidar/points
+    - Class: rviz_default_plugins/PointCloud2
+      Enabled: true
+      Name: Non-Ground LiDAR
+      Topic:
+        Value: /perception/lidar_nonground
+      Size (Pixels): 2
+      Style: Flat Squares
+      Color Transformer: AxisColor
+      Axis: Z
+    - Class: rviz_default_plugins/PointCloud2
+      Color: 255; 195; 0
+      Color Transformer: FlatColor
+      Enabled: true
+      Name: Surround Radar
+      Size (Pixels): 4
+      Style: Flat Squares
+      Topic:
+        Value: /radar/surround_points
+    - Class: rviz_default_plugins/Image
+      Enabled: true
+      Name: Front RGB Camera
+      Topic:
+        Value: /camera/rgb/image
+    - Class: rviz_default_plugins/Image
+      Enabled: true
+      Name: YOLO11n Detections
+      Topic:
+        Value: /perception/debug_image
+    - Class: rviz_default_plugins/Image
+      Enabled: true
+      Name: Lane Detection
+      Topic:
+        Value: /perception/lane_debug
+    - Class: rviz_default_plugins/Image
+      Enabled: true
+      Name: Rear RGB Camera
+      Topic:
+        Value: /camera/rear/image
+    - Class: rviz_default_plugins/Image
+      Enabled: true
+      Max Value: 60
+      Median window: 5
+      Min Value: 0
+      Name: Depth Camera
+      Normalize Range: false
+      Topic:
+        Value: /camera/depth/image
+    - Class: rviz_default_plugins/Odometry
+      Enabled: true
+      Name: Ego Odometry
+      Topic:
+        Value: /localization/pose
+      Keep: 20
+      Position Tolerance: 0.3
+      Shape:
+        Value: Arrow
+        Alpha: 0.5
+        Color: 40; 180; 255
+        Shaft Length: 0.6
+        Shaft Radius: 0.08
+        Head Length: 0.3
+        Head Radius: 0.16
+  Global Options:
+    Background Color: 22; 25; 32
+    Fixed Frame: odom
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/SetGoal
+      Topic:
+        Value: /goal_pose
+  Views:
+    Current:
+      Class: rviz_default_plugins/ThirdPersonFollower
+      Distance: 48.0
+      Focal Point:
+        X: 3.0
+        Y: 0.0
+        Z: 0.0
+      Pitch: 0.62
+      Yaw: 3.14159
+      Target Frame: base_link
+Window Geometry:
+  Depth Camera:
+    collapsed: false
+  Displays:
+    collapsed: false
+  Front RGB Camera:
+    collapsed: false
+  Height: 990
+  Hide Left Dock: false
+  Hide Right Dock: false
+  Lane Detection:
+    collapsed: false
+  QMainWindow State: 000000ff00000000fd0000000200000000000000d200000256fc0200000002fb000000100044006900730070006c0061007900730100000000000001840000001500fffffffb0000000a00560069006500770073010000018a000000cc0000001500ffffff00000003000003ac00000182fc0100000001fc00000000000003ac000000c000fffffffc0200000002fc0000025c000000be0000001500fffffffc0100000003fb0000002000460072006f006e00740020005200470042002000430061006d0065007200610100000000000001350000003c00fffffffb000000240059004f004c004f00310031006e00200044006500740065006300740069006f006e0073010000013b000001360000003c00fffffffb0000001c004c0061006e006500200044006500740065006300740069006f006e0100000277000001350000003c00fffffffc00000320000000be0000001500fffffffc0100000002fb0000001e00520065006100720020005200470042002000430061006d0065007200610100000000000001d30000003c00fffffffb0000001800440065007000740068002000430061006d00650072006101000001d9000001d30000003c00ffffff000002d40000025600000004000000040000000800000008fc00000000
+  Rear RGB Camera:
+    collapsed: false
+  Views:
+    collapsed: false
+  Width: 940
+  X: 72
+  Y: 32
+  YOLO11n Detections:
+    collapsed: false
