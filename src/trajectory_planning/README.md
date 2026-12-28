@@ -12,5 +12,5 @@ ros2 launch trajectory_planning phase3_autonomy.launch.py
 
 ## Test
 ```bash
-python3 -m pytest ~/drive-X/src/trajectory_planning/test/ -v
+python3 -m pytest ~/Drive-X/src/trajectory_planning/test/ -v
 ```

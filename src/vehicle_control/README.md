@@ -8,5 +8,5 @@ Pure Pursuit steering and PID longitudinal speed/braking control (`Phase 3`).
 
 ## Test
 ```bash
-python3 -m pytest ~/drive-X/src/vehicle_control/test/ -v
+python3 -m pytest ~/Drive-X/src/vehicle_control/test/ -v
 ```

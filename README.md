@@ -1,8 +1,10 @@
 <div align="center">
 
-# drive-X
+# Drive-X
 
-**Modular Closed-Loop Autonomous Driving Stack for ROS 2 Jazzy & CARLA 0.9.16**
+**Distributed Robotics Intelligence for Vehicle Autonomy**
+
+<sub>ROS 2 Jazzy · CARLA 0.9.16 · 13 Modular Packages</sub>
 
 [![ROS 2 Jazzy](https://img.shields.io/badge/ROS_2-Jazzy-22314E?style=flat-square&logo=ros&logoColor=white)](https://docs.ros.org/en/jazzy/)
 [![CARLA 0.9.16](https://img.shields.io/badge/CARLA-0.9.16-FF6F00?style=flat-square)](https://github.com/carla-simulator/carla/releases/tag/0.9.16)
@@ -20,7 +22,7 @@
 
 ## Overview
 
-**drive-X** is an end-to-end urban autonomous driving simulation stack built across **13 ROS 2 Jazzy packages** running synchronously with **CARLA 0.9.16** at **20 Hz**.
+**Drive-X** (*Distributed Robotics Intelligence for Vehicle Autonomy*) is an end-to-end urban autonomous driving simulation stack built across **13 ROS 2 Jazzy packages** running synchronously with **CARLA 0.9.16** at **20 Hz**.
 
 It implements the complete autonomy loop — **multi-sensor simulation, deep-learning object detection, multi-object tracking, camera–LiDAR–radar fusion, EKF localization, finite-state behavior planning, trajectory generation, Pure Pursuit + PID control, an independent AEB safety supervisor, dynamic traffic simulation, and quantitative scenario evaluation** — while keeping ground-truth simulator state strictly isolated from the autonomy pipeline.
 
@@ -200,8 +202,8 @@ Defined in [`src/scenario_manager/scenario_manager/scenarios.py`](src/scenario_m
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/BijoySarkar11/drive-X.git
-cd drive-X
+git clone https://github.com/BijoySarkar11/Drive-X.git
+cd Drive-X
 ```
 
 ### 2. Set `CARLA_ROOT`
@@ -246,7 +248,7 @@ source install/setup.bash
 ### Terminal 2 — Launch Full Autonomy Stack + RViz2
 
 ```bash
-cd drive-X
+cd Drive-X
 source /opt/ros/jazzy/setup.bash
 source ~/ad_venv/bin/activate   # if using a venv
 source install/setup.bash
@@ -259,7 +261,7 @@ By default, this launches all autonomy nodes in `Town05_Opt` with 48 NPC vehicle
 ### Terminal 3 (Optional) — Run Evaluation Scenarios
 
 ```bash
-cd drive-X
+cd Drive-X
 source /opt/ros/jazzy/setup.bash
 source ~/ad_venv/bin/activate   # if using a venv
 source install/setup.bash

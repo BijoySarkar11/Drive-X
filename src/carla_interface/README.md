@@ -23,11 +23,11 @@ export CARLA_ROOT="${CARLA_ROOT:-$HOME/CARLA_0.9.16}"
 
 # Terminal 2: carla_interface + RViz2
 source /opt/ros/jazzy/setup.bash
-source ~/drive-X/install/setup.bash
+source ~/Drive-X/install/setup.bash
 ros2 launch carla_interface carla_interface.launch.py
 ```
 
 ## Test
 ```bash
-python3 -m pytest ~/drive-X/src/carla_interface/test/
+python3 -m pytest ~/Drive-X/src/carla_interface/test/
 ```
